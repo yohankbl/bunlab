@@ -1,16 +1,18 @@
-# BunLab Smash Club — React Demo
+# BunLab Smash Club — React + Vite (PRO, patch Vercel)
 
-Site multi‑pages moderne (React + Vite) avec transitions Framer Motion, Tailwind via CDN, menu, réservations (simulation), galerie, à‑propos, contact + Google Maps.
+Projet prêt Vercel avec HashRouter, vite.config.js, @vitejs/plugin-react et Node >=20.
 
-## Déploiement rapide (Vercel)
-
-1. **Upload sur GitHub** : pousse ce dossier dans un repo `bunlab-smash-club`.
-2. **Vercel** : Add New → Project → sélectionne le repo → Deploy.
-3. L'URL de prod sera du type `https://bunlab-smash-club.vercel.app`.
+## Déployer (GitHub → Vercel)
+1) **Dézippez** et uploadez le **contenu** dans votre repo GitHub :
+   - index.html, package.json, vite.config.js, vercel.json, README.md, src/, public/
+2) Sur **Vercel** : Add New → Project → choisissez le repo → Deploy.
+   - Build Command : `npm run build`
+   - Output Directory : `dist`
+   - Node.js : 20
+3) Ouvrez l’URL → les pages sont en `/#/menu`, `/#/reservations`, etc.
 
 ## Dev local
-
-```bash
+```
 npm install
 npm run dev
 ```
